@@ -1,0 +1,11 @@
+wsl_project.venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw/
+data/interim/
+data/processed/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
